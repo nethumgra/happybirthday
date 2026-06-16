@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Hasini!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Phase 1: Birthday Banner -->
+        <section id="phase1" class="screen active">
+            <div class="banner">
+                <h1>🎉 Birthday Party 🎉</h1>
+            </div>
+            <div class="content">
+                <h2 class="glow-text">Happy Birthday Hasini!</h2>
+                <p>We have a special surprise for you...</p>
+                <button id="startBtn" class="btn primary-btn">Start</button>
+            </div>
+            <div class="confetti"></div>
+        </section>
+
+        <!-- Phase 2: Cake -->
+        <section id="phase2" class="screen">
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="plate"></div>
+                    <div class="layer layer-bottom"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-top"></div>
+                    
+                    <div class="candles" id="candles">
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cake-slice hidden" id="cakeSlice">
+                    <div class="layer layer-bottom"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-top"></div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="windBtn" class="btn secondary-btn">🌬️ Wind</button>
+                <button id="nextBtn" class="btn primary-btn hidden" style="transition: opacity 0.5s ease;">Next ➡️</button>
+            </div>
+        </section>
+
+        <!-- Phase 3: Grand Opening -->
+        <section id="phase3" class="screen">
+            <div class="curtain left-curtain"></div>
+            <div class="curtain right-curtain"></div>
+            
+            <div class="grand-opening-content hidden" id="grandOpeningContent">
+                <h1 class="gold-text">Retail Shop Grand Opening</h1>
+                <h2 class="subtitle">Welcome our 1st Customer: <span>Hasini</span>!</h2>
+                
+                <div class="ribbon-container">
+                    <div class="ribbon left-ribbon"></div>
+                    <div class="ribbon right-ribbon"></div>
+                    <div class="ribbon-knot">🎀</div>
+                </div>
+                
+                <div class="scissor-container">
+                    <div class="scissor" id="scissor">✂️</div>
+                </div>
+                
+                <button id="scissorBtn" class="btn primary-btn">Cut the Ribbon</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
